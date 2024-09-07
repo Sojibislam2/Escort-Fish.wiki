@@ -1,0 +1,1 @@
+Privacy and security are essential when booking an escort, and [EscortFish](https://escortfish.sh/) prioritizes both. The platform uses advanced security measures to ensure your personal information remains confidential. With EscortFish’s secure messaging system, you can communicate with your chosen escort discreetly, guaranteeing peace of mind throughout the booking process.
